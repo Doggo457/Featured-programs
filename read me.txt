@@ -1,0 +1,3 @@
+"jdbc:mysql://localhost:3306/cat_database"
+username: user, password: user123
+username: admin, password: admin123
